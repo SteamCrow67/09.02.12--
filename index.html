@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>09.02.12 Техническая эксплуатация ИС — День открытых дверей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======= ВЕРХНЯЯ ПАНЕЛЬ: ЛОГОТИП + НАВИГАЦИЯ ======= -->
+    <header class="topbar" id="topbar">
+        <div class="container topbar__inner">
+
+            <!-- ЛОГОТИП + НАЗВАНИЕ -->
+            <a href="#top" class="topbar__brand">
+                <img src="image/logo.png" alt="Логотип техникума" class="topbar__logo">
+                <div class="topbar__titles">
+                    <span class="topbar__title-main">Люберецкий техникум</span>
+                    <span class="topbar__title-sub">им. Ю.А. Гагарина</span>
+                </div>
+            </a>
+
+            <!-- НАВИГАЦИЯ -->
+            <nav class="nav" id="mainNav">
+                <a href="#about">О специальности</a>
+                <a href="#address">Как добраться</a>
+                <a href="#day">Один день</a>
+                <a href="#facts">Факты</a>
+                <a href="#steps">Поступление</a>
+                <a href="#games">Навыки</a>
+            </nav>
+
+            <a href="#signup" class="btn btn--primary topbar__cta">Записаться на ДОД</a>
+
+            <!-- БУРГЕР -->
+            <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- МОБИЛЬНОЕ МЕНЮ -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#about">О специальности</a>
+            <a href="#address">Как добраться</a>
+            <a href="#day">Один день</a>
+            <a href="#facts">Факты</a>
+            <a href="#steps">Поступление</a>
+            <a href="#games">Навыки</a>
+            <a href="#signup" class="btn btn--primary">Записаться на ДОД</a>
+        </div>
+    </header>
+
+    <!-- ======= HERO (твоя градиентная шапка) ======= -->
+    <section class="hero" id="top">
+        <div class="container hero__inner">
+            <span class="hero__badge">Код специальности: 09.02.12</span>
+            <h1>Техническая эксплуатация и сопровождение информационных систем</h1>
+            <p>Стань мастером цифрового мира: от настройки серверов до защиты данных.</p>
+            <div class="hero__actions">
+                <a href="#signup" class="btn btn--ghost">Записаться на ДОД</a>
+                <a href="#games" class="btn btn--ghost btn--ghost-alt">Проверить свои навыки</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= О СПЕЦИАЛЬНОСТИ ======= -->
+    <section id="about" class="container">
+        <div class="panel" id="info">
+            <h2>О специальности</h2>
+            <p>Выпускники специальности занимаются администрированием сетей, настройкой оборудования, поддержкой программного обеспечения и баз данных. Это идеальный выбор для тех, кто любит технику и хочет понимать, как работает интернет «под капотом».</p>
+
+            <div class="location-block">
+                <h3>Где проходят занятия?</h3>
+                <p>Практические и лекционные занятия проводятся в <strong>корпусе по адресу г. Дзержинский, ул. Академика Жукова, 24</strong>.</p>
+                <div class="image-placeholder main-img">
+                    <img src="https://raw.githubusercontent.com/SteamCrow67/09.02.12-/main/image/corpus.jpg" alt="Учебный корпус">
+                </div>
+            </div>
+
+            <div class="study-process">
+                <h3>Как проходит обучение?</h3>
+                <p>Студенты работают с реальным сетевым оборудованием, собирают ПК, настраивают Linux и Windows Server.</p>
+                <div class="image-placeholder study-img">
+                    <img src="image/kids.jpg" alt="Студенты работают с оборудованием">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= ГДЕ УЧИТЬСЯ / КАК ДОБРАТЬСЯ ======= -->
+    <section class="address" id="address">
+        <div class="container">
+            <h2>Где учиться</h2>
+            <p class="section-subtitle">Корпус техникума в г. Дзержинский — легко добраться на метро, электричке или автомобиле</p>
+
+            <div class="address__grid">
+                <div class="address__card">
+                    <div class="address__icon">📍</div>
+                    <div>
+                        <h3>Главный корпус</h3>
+                        <p class="address__street">г. Дзержинский, ул. Академика Жукова, 24</p>
+                        <p class="address__meta">♿ Доступная среда</p>
+                        <p class="address__meta">🕐 Пн–Пт: 8:30 – 18:00</p>
+                    </div>
+                </div>
+                <div class="address__photo">
+                    <img src="https://raw.githubusercontent.com/SteamCrow67/09.02.12-/main/image/corpus.jpg" alt="Главный корпус техникума">
+                    <div class="address__photo-caption">ул. Академика Жукова</div>
+                </div>
+            </div>
+
+            <h3 class="address__route-title">🚌 Как добраться</h3>
+            <div class="routes__grid">
+
+                <div class="route-card">
+                    <div class="route-card__header">
+                        <div class="route-card__icon route-card__icon--metro">М</div>
+                        <div>
+                            <div class="route-card__transport">Метро</div>
+                            <div class="route-card__station">Котельники</div>
+                        </div>
+                        <div class="route-card__time">~30 мин</div>
+                    </div>
+                    <!-- ЗАМЕНИТЕ номера автобусов на актуальные для вашего корпуса -->
+                    <p class="route-card__text">
+                        Выход из метро к остановке, далее автобусы до остановки <strong>«Площадь Святителя Николая»</strong>. Несколько минут пешком до корпуса.
+                    </p>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-card__header">
+                        <div class="route-card__icon route-card__icon--train">🚃</div>
+                        <div>
+                            <div class="route-card__transport">Электричка</div>
+                            <div class="route-card__station">Люберцы-1</div>
+                        </div>
+                        <div class="route-card__time">~20 мин</div>
+                    </div>
+                    <p class="route-card__text">
+                        От станции — местный автобус или маршрутка до остановки <strong>«Университет Угреша».</strong>
+                    </p>
+                </div>
+
+                <div class="route-card">
+                    <div class="route-card__header">
+                        <div class="route-card__icon route-card__icon--car">🚗</div>
+                        <div>
+                            <div class="route-card__transport">На автомобиле</div>
+                            <div class="route-card__station">Из Москвы по Новорязанскому ш.</div>
+                        </div>
+                        <div class="route-card__time">~25 мин</div>
+                    </div>
+                    <p class="route-card__text">
+                        По Новорязанскому шоссе до Дзержинского, далее по ул. Академика Жукова. Парковка рядом с корпусом.
+                    </p>
+                </div>
+
+            </div>
+         </div>
+      </section>
+ <!-- ======= ОДИН ДЕНЬ ИЗ ЖИЗНИ СТУДЕНТА (терминал) ======= -->
+<section class="day" id="day">
+    <div class="container">
+        <h2>Один день из жизни студента</h2>
+
+        <div class="day__grid">
+
+            <div class="term-card reveal">
+                <div class="term-card__bar">
+                    <span class="term-dot term-dot--red"></span>
+                    <span class="term-dot term-dot--yellow"></span>
+                    <span class="term-dot term-dot--green"></span>
+                    <span class="term-card__title">08:30 · networks-lab</span>
+                    <span class="term-card__status">✓ done</span>
+                </div>
+                <div class="term-card__body">
+                    <p class="term-line"><span class="term-prompt">$</span> ./schedule --time 08:30</p>
+                    <h3>Компьютерные сети</h3>
+                    <p class="term-card__desc">Собираем локальную сеть в лаборатории: обжимаем витую пару, настраиваем коммутатор, проверяем связь.</p>
+                    <p class="term-line term-line--out"><span class="term-prompt">></span> ping 192.168.0.1 — 0% потерь, сеть поднята</p>
+                </div>
+            </div>
+
+            <div class="term-card reveal">
+                <div class="term-card__bar">
+                    <span class="term-dot term-dot--red"></span>
+                    <span class="term-dot term-dot--yellow"></span>
+                    <span class="term-dot term-dot--green"></span>
+                    <span class="term-card__title">10:15 · linux-server</span>
+                    <span class="term-card__status">✓ done</span>
+                </div>
+                <div class="term-card__body">
+                    <p class="term-line"><span class="term-prompt">$</span> sudo systemctl start apache2</p>
+                    <h3>Администрирование Linux</h3>
+                    <p class="term-card__desc">Поднимаем веб-сервер на Ubuntu: Apache, права доступа, SSH. Всё через терминал — никаких мышек.</p>
+                    <p class="term-line term-line--out"><span class="term-prompt">></span> HTTP/1.1 200 OK — сайт живёт</p>
+                </div>
+            </div>
+
+            <div class="term-card reveal">
+                <div class="term-card__bar">
+                    <span class="term-dot term-dot--red"></span>
+                    <span class="term-dot term-dot--yellow"></span>
+                    <span class="term-dot term-dot--green"></span>
+                    <span class="term-card__title">12:00 · lunch.sh</span>
+                    <span class="term-card__status term-card__status--break">🍕 break</span>
+                </div>
+                <div class="term-card__body">
+                    <p class="term-line"><span class="term-prompt">$</span> ./canteen --card student</p>
+                    <h3>Обед в столовой</h3>
+                    <p class="term-card__desc">По студенческому — 180 ₽. Обсуждаем, кто вчера уронил прод-сервер и как его подняли за 10 минут.</p>
+                    <p class="term-line term-line--out"><span class="term-prompt">></span> budget: −180 ₽ | uptime команды: 99.9%</p>
+                </div>
+            </div>
+
+            <div class="term-card reveal">
+                <div class="term-card__bar">
+                    <span class="term-dot term-dot--red"></span>
+                    <span class="term-dot term-dot--yellow"></span>
+                    <span class="term-dot term-dot--green"></span>
+                    <span class="term-card__title">13:00 · hardware-maintenance</span>
+                    <span class="term-card__status">✓ done</span>
+                </div>
+                <div class="term-card__body">
+                    <p class="term-line"><span class="term-prompt">$</span> sudo apt install thermal-paste</p>
+                    <h3>Сборка и обслуживание ПК</h3>
+                    <p class="term-card__desc">Разбираем системный блок, чистим от пыли, меняем термопасту, тестируем память. Практика на реальном железе.</p>
+                    <p class="term-line term-line--out"><span class="term-prompt">></span> CPU temp: 85°C → 42°C, всё ок</p>
+                </div>
+            </div>
+
+            <div class="term-card reveal">
+                <div class="term-card__bar">
+                    <span class="term-dot term-dot--red"></span>
+                    <span class="term-dot term-dot--yellow"></span>
+                    <span class="term-dot term-dot--green"></span>
+                    <span class="term-card__title">15:30 · meet-employer</span>
+                    <span class="term-card__status term-card__status--live">● live</span>
+                </div>
+                <div class="term-card__body">
+                    <p class="term-line"><span class="term-prompt">$</span> ssh junior@it-company</p>
+                    <h3>Встреча с работодателем</h3>
+                    <p class="term-card__desc">Системный администратор местной IT-компании рассказывает, какие навыки нужны junior-специалисту и сколько платят на старте.</p>
+                    <p class="term-line term-line--out"><span class="term-prompt">></span> offer: от 50 000 ₽ на старте</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- ======= ТРИ ГЛАВНЫХ ВОПРОСА ======= -->
+    <section class="facts" id="facts">
+        <div class="container">
+            <h2>Три главных вопроса</h2>
+            <div class="facts__grid">
+                <div class="fact-card reveal">
+                    <div class="fact-card__icon">🎓</div>
+                    <h3>Чему научишься</h3>
+                    <ul>
+                        <li>Настраивать локальные сети и Wi-Fi</li>
+                        <li>Работать с Linux и Windows Server</li>
+                        <li>Администрировать базы данных</li>
+                        <li>Собирать и ремонтировать ПК</li>
+                        <li>Обеспечивать информационную безопасность</li>
+                    </ul>
+                </div>
+                <div class="fact-card reveal">
+                    <div class="fact-card__icon">💼</div>
+                    <h3>Кем работать</h3>
+                    <ul>
+                        <li>Системный администратор</li>
+                        <li>Сетевой инженер</li>
+                        <li>Специалист технической поддержки</li>
+                        <li>Администратор баз данных</li>
+                        <li>Инженер по ИБ</li>
+                        <li>DevOps-стажёр (с ростом)</li>
+                    </ul>
+                </div>
+                <div class="fact-card reveal">
+                    <div class="fact-card__icon">💰</div>
+                    <h3>Зарплата на старте</h3>
+                    <p class="fact-card__big">от 50 000 ₽</p>
+                    <p>Через 2–3 года опыта — 80 000–130 000 ₽. Сетевой инженер или DevOps — от 180 000 ₽.</p>
+                    <p class="fact-card__note">Данные по региону, 2026 г.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= 4 ШАГА ДО ЗАЧИСЛЕНИЯ ======= -->
+    <section class="steps" id="steps">
+        <div class="container">
+            <h2>4 шага до зачисления</h2>
+            <div class="steps__grid">
+                <div class="step reveal">
+                    <div class="step__num">01</div>
+                    <h3>Подай документы</h3>
+                    <p>Аттестат, паспорт, СНИЛС, медсправка 086/у. Можно через Госуслуги или лично.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step__num">02</div>
+                    <h3>Следи за конкурсом</h3>
+                    <p>Средний балл аттестата — главный критерий. Проходной в прошлом году — 4.0.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step__num">03</div>
+                    <h3>Получи оригинал</h3>
+                    <p>Если проходишь — принеси оригинал аттестата до даты, указанной в приказе.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step__num">04</div>
+                    <h3>Начни учиться</h3>
+                    <p>1 сентября — организационная линейка. Срок обучения: 3 года 10 месяцев (на базе 9 класса).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Квиз опрос -->
+    <section id="quiz-section" class="container">
+        <h2>Подходит ли тебе эта специальность?</h2>
+        <div id="quiz-container">
+            <form id="career-quiz">
+                <div class="question active">
+                    <p>1. Тебе нравится разбираться, почему что-то сломалось?</p>
+                    <label><input type="radio" name="q1" value="yes"> Да, я люблю чинить вещи</label>
+                    <label><input type="radio" name="q1" value="no"> Нет, лучше купить новое</label>
+                </div>
+                
+                <div class="question hidden">
+                    <p>2. Ты готов сидеть за компьютером по несколько часов, настраивая систему?</p>
+                    <label><input type="radio" name="q2" value="yes"> Да, меня это не пугает</label>
+                    <label><input type="radio" name="q2" value="no"> Нет, я хочу больше двигаться</label>
+                </div>
+
+                <div class="question hidden">
+                    <p>3. Английский язык в интерфейсах программ тебя пугает?</p>
+                    <label><input type="radio" name="q3" value="no"> Нет, я быстро привыкаю</label>
+                    <label><input type="radio" name="q3" value="yes"> Да, это сложно</label>
+                </div>
+
+                <button type="button" id="next-btn">Далее</button>
+            </form>
+            <div id="quiz-result" class="hidden"></div>
+        </div>
+    </section>
+
+    <!-- ======= МИНИ-ИГРЫ (твоя фишка, без изменений) ======= -->
+    <section id="games-section" class="container">
+        <h2>Проверь свои навыки (Мини-игры)</h2>
+
+        <div class="game-card" id="games">
+            <h3>Задача 1: Пропал интернет в бухгалтерии</h3>
+            <p>Пользователь жалуется на отсутствие сети. Вы пришли в серверную. Какой кабель нужно подключить к патч-панели, чтобы восстановить связь с рабочим местом бухгалтера?</p>
+            <div class="cables-container">
+
+                <!-- VGA -->
+                <div class="cable rj45" onclick="checkCable(this, 'rj45')">
+                    <svg viewBox="0 0 100 100" class="cable-icon">
+                        <rect x="42" y="78" width="16" height="20" rx="7" fill="#37474f"/>
+                        <rect x="34" y="62" width="32" height="18" rx="3" fill="#455a64"/>
+                        <path d="M18 30 H82 L72 62 H28 Z" fill="#1565c0"/>
+                        <g fill="#bbdefb">
+                            <circle cx="24" cy="41" r="2.6"/><circle cx="31" cy="41" r="2.6"/>
+                            <circle cx="39" cy="41" r="2.6"/><circle cx="46" cy="41" r="2.6"/>
+                            <circle cx="54" cy="41" r="2.6"/><circle cx="61" cy="41" r="2.6"/>
+                            <circle cx="69" cy="41" r="2.6"/><circle cx="76" cy="41" r="2.6"/>
+                            <circle cx="28" cy="52" r="2.6"/><circle cx="36" cy="52" r="2.6"/>
+                            <circle cx="43" cy="52" r="2.6"/><circle cx="50" cy="52" r="2.6"/>
+                            <circle cx="57" cy="52" r="2.6"/><circle cx="64" cy="52" r="2.6"/>
+                            <circle cx="72" cy="52" r="2.6"/>
+                        </g>
+                        <circle cx="12" cy="46" r="5" fill="#90a4ae"/>
+                        <circle cx="88" cy="46" r="5" fill="#90a4ae"/>
+                    </svg>
+                    <span>VGA</span>
+                </div>
+
+                <!-- Телефонный RJ-11 -->
+                <div class="cable rj11" onclick="checkCable(this, 'rj11')">
+                    <svg viewBox="0 0 100 100" class="cable-icon">
+                        <rect x="45" y="80" width="10" height="18" rx="5" fill="#607d8b"/>
+                        <path d="M36 38 H64 V82 H36 Z" fill="#f5f5f5" stroke="#9e9e9e" stroke-width="2"/>
+                        <rect x="44" y="28" width="12" height="12" rx="2" fill="#eeeeee" stroke="#9e9e9e" stroke-width="2"/>
+                        <g fill="#f9a825">
+                            <rect x="40" y="38" width="3.6" height="11"/>
+                            <rect x="45.2" y="38" width="3.6" height="11"/>
+                            <rect x="50.4" y="38" width="3.6" height="11"/>
+                            <rect x="55.6" y="38" width="3.6" height="11"/>
+                        </g>
+                    </svg>
+                    <span>Телефонный</span>
+                </div>
+
+                <!-- Витая пара RJ-45 -->
+                <div class="cable rj45-correct" onclick="checkCable(this, 'rj45-correct')">
+                    <svg viewBox="0 0 100 100" class="cable-icon">
+                        <rect x="44" y="80" width="12" height="18" rx="6" fill="#1565c0"/>
+                        <path d="M30 34 H70 V82 H30 Z" fill="#eceff1" stroke="#90a4ae" stroke-width="2"/>
+                        <rect x="42" y="24" width="16" height="12" rx="2" fill="#cfd8dc" stroke="#90a4ae" stroke-width="2"/>
+                        <g fill="#f9a825">
+                            <rect x="33" y="34" width="3.4" height="12"/>
+                            <rect x="37.6" y="34" width="3.4" height="12"/>
+                            <rect x="42.2" y="34" width="3.4" height="12"/>
+                            <rect x="46.8" y="34" width="3.4" height="12"/>
+                            <rect x="51.4" y="34" width="3.4" height="12"/>
+                            <rect x="56" y="34" width="3.4" height="12"/>
+                            <rect x="60.6" y="34" width="3.4" height="12"/>
+                            <rect x="65.2" y="34" width="3.4" height="12"/>
+                        </g>
+                    </svg>
+                    <span>Витая пара (RJ-45)</span>
+                </div>
+
+                <!-- HDMI -->
+                <div class="cable hdmi" onclick="checkCable(this, 'hdmi')">
+                    <svg viewBox="0 0 100 100" class="cable-icon">
+                        <rect x="44" y="78" width="12" height="20" rx="6" fill="#212121"/>
+                        <rect x="36" y="60" width="28" height="20" rx="3" fill="#424242"/>
+                        <path d="M22 38 H78 L70 60 H30 Z" fill="#b0bec5" stroke="#78909c" stroke-width="2"/>
+                        <path d="M30 44 H70 L65 54 H35 Z" fill="#263238"/>
+                    </svg>
+                    <span>HDMI</span>
+                </div>
+
+            </div>
+            <p id="cable-feedback"></p>
+            <div id="cable-success" class="success-block">
+                <div class="success-check">✓</div>
+                <div class="success-label">Правильно! К патч-панели подключают витую пару с коннектором RJ-45.</div>
+            </div>
+            <div id="cable-error" class="error-block">
+                <div class="error-icon">✗</div>
+                <div class="error-label" id="cable-error-text">Неправильно, попробуй ещё раз</div>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <h3>Задача 2: Сервер шумит</h3>
+            <p>Сервер издает странный треск и перегревается. Найдите неисправный вентилятор на схеме — кликни по одному из трёх (1, 2 или 3).</p>
+            <div class="server-model-container">
+                <div class="server-model">
+                    <img src="image/схема вентиляторы.png" alt="3D модель сервера с вентиляторами">
+                    <div class="fan-zone" data-fan="1" style="top: 21%; left: 51%;" onclick="checkFan(this)">
+                        <span class="fan-num">1</span><span class="tooltip">Вентилятор 1</span>
+                    </div>
+                    <div class="fan-zone" data-fan="2" style="top: 49%; left: 51%;" onclick="checkFan(this)">
+                        <span class="fan-num">2</span><span class="tooltip">Вентилятор 2</span>
+                    </div>
+                    <div class="fan-zone" data-fan="3" style="top: 76%; left: 51%;" onclick="checkFan(this)">
+                        <span class="fan-num">3</span><span class="tooltip">Вентилятор 3</span>
+                    </div>
+                </div>
+                <div id="fan-success" class="success-block">
+                    <div class="success-check">✓</div>
+                    <div class="success-label">Правильно! Средний вентилятор (№2) заклинило — он трещит и не охлаждает сервер.</div>
+                </div>
+                <div id="fan-error" class="error-block">
+                    <div class="error-icon">✗</div>
+                    <div class="error-label" id="fan-error-text">Не тот вентилятор</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= ЗАПИСЬ НА ДОД ======= -->
+    <section class="signup" id="signup">
+        <div class="container">
+            <div class="signup__inner">
+                <h2>Приходи на День открытых дверей</h2>
+                <div class="signup__info">
+                    <div>📅 <strong>Дата:</strong> 15 ноября 2026</div>
+                    <div>🕙 <strong>Время:</strong> 10:00 – 15:00</div>
+                    <div>📍 <strong>Место:</strong> г. Дзержинский, ул. Академика Жукова, 24</div>
+                </div>
+                <form class="signup__form" id="signupForm">
+                    <input type="text" placeholder="Имя" required>
+                    <input type="tel" placeholder="Телефон" required>
+                    <input type="email" placeholder="E-mail" required>
+                    <button type="submit" class="btn btn--primary btn--large">Записаться</button>
+                </form>
+                <p class="signup__success hidden" id="signupSuccess">✅ Заявка отправлена! Ждите звонка приёмной комиссии.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ГБПОУ МО Люберецкий техникум имени Героя Советского Союза, лётчика-космонавта Ю. А. Гагарина.</p>
+        <p>Специальность 09.02.12 Техническая эксплуатация и сопровождение информационных систем</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
